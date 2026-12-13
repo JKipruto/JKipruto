@@ -1,5 +1,5 @@
 
-<h1 align="center">Wie Geht, I'm John 👋</h1>
+<h1 align="center">Wie Geht, I'm John</h1>
 
 <h3 align="center">
   Software Engineering Student building towards Machine Learning & Artificial Intelligence
